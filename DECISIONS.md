@@ -2,11 +2,15 @@
 
 *What this is:* a short record of the important calls we made and **why** — especially the moments the project changed direction. A pivot is never "lost": come back here to see what we were thinking.
 
-*Newest first. Last updated: 2026-09-28.*
+*Newest first. Last updated: 2026-12-03.*
 
 ---
 
-### 2026-09-28 (latest) — A lost hero is made harmless rather than impossible
+### 2026-12-03 (latest) — The Mending loses its salt pinch
+
+Joby ruled that raw sunsalt never heals anyone except a creature or object imbued by the machine in the folded tower (CAMPAIGN.md §2, The Folded Tower). That contradicted the Mending's "third payment", a pinch of raw salt fed into a mend to spare the mender's thread, which had come from his earlier ask to bring sunsalt into the art (see 2026-08-10 below). Offered a choice between cutting the pinch and keeping it as "the salt opens and the mender heals", he cut it. A mend is now paid from the mender's own thread alone, so every serious mend has two prices rather than three, and a goblin healing with salt reads as something no mender has ever been able to do. The resonance between a mender giving and a Reactor ripping is untouched.
+
+### 2026-09-28 — A lost hero is made harmless rather than impossible
 
 Ben opened the builder and found Century gone, because a hero lives only in the browser that made it, and browsers forget: a new device, cleared history, a private window, or Safari clearing a site's data after seven days without a visit. Nothing short of real accounts prevents that, and accounts were ruled out for a children's table, so the aim became making a loss cheap to undo without the DM's help.
 
