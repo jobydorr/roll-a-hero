@@ -4184,7 +4184,7 @@ window.DM_CAMPAIGN = {
       "title": "Salt-smoother — the goblin that heals",
       "parent": "f-monsters",
       "order": 150,
-      "rev": 4,
+      "rev": 5,
       "tags": [
         "fold",
         "goblin",
@@ -4196,10 +4196,10 @@ window.DM_CAMPAIGN = {
         "hp": "14",
         "ac": "12",
         "speed": "30 feet",
-        "attack": "Hooked stick: +4 to hit, 1d6 damage",
+        "attack": "Hooked stick: +4 to hit, 1d6 damage. GUIDING SPARK: +4 to hit, range 60 feet, 2d6 damage. A streak of white light hits the target and leaves it glowing, so the next attack anyone makes against it before the goblin's next turn has advantage. It costs no salt.",
         "trick": "It eats one pinch of raw sunsalt from its pouch for each spell, and it carries four. SMOOTH: it flicks a pinch at one creature it can see within 30 feet, and the hurt flattens out like a creased page pressed smooth, so the creature gets back 2d4+2 hit points. EASE: it throws a pinch at a spot within 30 feet, and everyone within 10 feet of that spot gets back 1d4 hit points, heroes included if they are standing in it. ITS WEAKNESS IS THE POUCH: a hero who hits it can knock the pouch away instead of doing damage, and without salt it cannot cast."
       },
-      "body": "A goblin healer that Joby added at the table at [[t-gate|the lowest gate]] (2026-11-21), the second goblin caster after [[cr-salt-licker|the salt-licker]]. All of its healing works at range, and none of it needs a touch (Joby, 2026-11-23). ITS MAGIC COMES FROM THE ALTERING MACHINE. It has been put through an instrument that lets it use raw salt as a reagent, which is new and unknown to the colleges of magic (Joby, 2026-11-23; see [[ref-search|▶ WHO TAKES PEOPLE]]). Raw salt never heals for anyone except a caster who has been through the machine (Joby, 2026-11-23), so a goblin healing with salt is a sign that something unnatural has been done to it.\n\nAS PLAYED, it mistook Bob for still being on the goblins' side and healed him while he was fighting the goose.\n\n⚠ Proposed, not chosen: it took Bob for one of its own because Bob still wears the yoke with [[ref-search|the mark]] on it, and the mark means \"ours\" to a crew that cannot read. If that holds, anyone wearing or carrying the mark can fool it.\n\n⚠ Filled in, and Joby's to change: the name, the stats, the hooked stick, the two spells, the four pinches, and the pouch as its weakness."
+      "body": "A goblin healer that Joby added at the table at [[t-gate|the lowest gate]] (2026-11-21), the second goblin caster after [[cr-salt-licker|the salt-licker]]. All of its healing works at range, and none of it needs a touch (Joby, 2026-11-23). ITS MAGIC COMES FROM THE ALTERING MACHINE. It has been put through an instrument that lets it use raw salt as a reagent, which is new and unknown to the colleges of magic (Joby, 2026-11-23; see [[ref-search|▶ WHO TAKES PEOPLE]]). Raw salt never heals for anyone except a caster who has been through the machine (Joby, 2026-11-23), so a goblin healing with salt is a sign that something unnatural has been done to it.\n\nAS PLAYED, it mistook Bob for still being on the goblins' side and healed him while he was fighting the goose.\n\n⚠ Proposed, not chosen: it took Bob for one of its own because Bob still wears the yoke with [[ref-search|the mark]] on it, and the mark means \"ours\" to a crew that cannot read. If that holds, anyone wearing or carrying the mark can fool it.\n\n⚠ Filled in, and Joby's to change: the name, the stats, the hooked stick, the two spells, the four pinches, and the pouch as its weakness.\n\n⚠ Added at Joby's ask (2026-12-05), a battle cleric's attack spell modeled on Guiding Bolt. Filled in, and his to change: the name, +4 to hit, 60 feet, 2d6, and that it costs no salt (as the salt-licker's spit light costs none)."
     },
     {
       "schema": 1,
